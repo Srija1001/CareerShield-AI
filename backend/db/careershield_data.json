@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "_id": "1",
+      "id": "1",
+      "firstName": "s",
+      "lastName": "g",
+      "email": "srija@gmail.com",
+      "password": "$2a$12$4H4j9NdwCTTM5Uocr2wb0.wv8WTy1lk5/FWn0//35tW.j4N5Xkqri",
+      "avatar": "🐉",
+      "careerGoal": "Land my first job",
+      "shieldScore": 0,
+      "resumeScore": 0,
+      "interviewScore": 0,
+      "scamScore": 0,
+      "onlineScore": 0,
+      "toolsUsed": 0,
+      "scansDone": 0,
+      "roadmapsCreated": 0,
+      "createdAt": "2026-06-13T04:51:30.438Z",
+      "updatedAt": "2026-06-13T04:51:30.438Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "1",
+      "userId": "1",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxIiwiaWF0IjoxNzgxMzI2MjkwLCJleHAiOjE3ODM5MTgyOTB9.JNEN-_GsyBfDCmblZBR7zLgfX6yDRbPO3Eha1RVRRF0",
+      "expiresAt": "2026-07-13T04:51:30.455Z",
+      "createdAt": "2026-06-13T04:51:30.455Z"
+    }
+  ],
+  "tool_history": [],
+  "_meta": {
+    "nextUserId": 2,
+    "nextHistoryId": 1,
+    "nextSessionId": 2
+  }
+}
